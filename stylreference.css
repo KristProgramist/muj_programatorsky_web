@@ -1,0 +1,20 @@
+<style>
+  .certifikat {
+    margin-bottom: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .certifikat p {
+    font-weight: bold;
+  }
+
+  .certifikat a {
+    color: #007BFF;
+    text-decoration: none;
+  }
+
+  .certifikat a:hover {
+    text-decoration: underline;
+  }
+</style>
